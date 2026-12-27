@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.tmp
+.tmp_*
+*.log
+.DS_Store
+out/
+dist/
+*.eprj*
